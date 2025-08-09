@@ -1,2 +1,2 @@
-# hello
-Source code for my personal website and blog.
+# Hello!
+This repository contains source code for my personal website and blog.
